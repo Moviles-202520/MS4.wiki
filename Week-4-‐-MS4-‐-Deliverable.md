@@ -4,9 +4,9 @@
 
 # 3. Problems-Alternative-Solutions (PAS):
 ## 1
-### Problems:
-### Alternatives:
-### Solutions:
+### Problems: The information given to the reader varies depending on the newspaper he is reading. Leading to misinformation or favoritism. 
+### Alternatives: The reader searches for various articles one by one, in each article the reader tries to reveal the pieces of misinformation present on the article or the level of favoritism. Which makes the reader read articles the reader wished to not have read, losing time.
+### Solutions: Having an unified place where the reader can consult all the articles at once that cover certain event. With each article being ranked by favoritism and misinformation. So that the reader does not have to read all the articles.
 ## 2
 ### Problems:
 ### Alternatives:
@@ -43,14 +43,7 @@
 ### Problems:
 ### Alternatives:
 ### Solutions:
-## 11
-### Problems:
-### Alternatives:
-### Solutions:
-## 12
-### Problems:
-### Alternatives:
-### Solutions:
+
 
 # 4. Context Canvas:
 
