@@ -8,9 +8,9 @@
 ### Alternatives: The reader searches for various articles one by one, in each article the reader tries to reveal the pieces of misinformation present on the article or the level of favoritism. Which makes the reader read articles the reader wished to not have read, losing time.
 ### Solutions: Having an unified place where the reader can consult all the articles at once that cover certain event. With each article being ranked by favoritism and misinformation. So that the reader does not have to read all the articles.
 ## 2
-### Problems:
-### Alternatives:
-### Solutions:
+### Problems: The visibility of the news does not depend on what news paper is the "best" or the more "neutral" less emotionally driven. The news that are more easy to find are, are the ones with more clicks which in most of the times are not the "best".
+### Alternatives: The user has to search and dig through the internet past the click-baits, searching for an article that really has the intention to inform. This process takes time and can be tedious from time to time.
+### Solutions: Having a visibility system that rewards the news that are better ranked by the users. Better ranked with the metrics our app defines. This metrics include: the amount of misinformation, the amount of favoritism present in the article
 ## 3
 ### Problems:
 ### Alternatives:
