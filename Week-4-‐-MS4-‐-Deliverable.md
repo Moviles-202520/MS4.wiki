@@ -3,6 +3,54 @@
 # 2. Extra persona:
 
 # 3. Problems-Alternative-Solutions (PAS):
+## 1
+### Problems:
+### Alternatives:
+### Solutions:
+## 2
+### Problems:
+### Alternatives:
+### Solutions:
+## 3
+### Problems:
+### Alternatives:
+### Solutions:
+## 4
+### Problems:
+### Alternatives:
+### Solutions:
+## 5
+### Problems:
+### Alternatives:
+### Solutions:
+## 6
+### Problems:
+### Alternatives:
+### Solutions:
+## 7
+### Problems:
+### Alternatives:
+### Solutions:
+## 8
+### Problems:
+### Alternatives:
+### Solutions:
+## 9
+### Problems:
+### Alternatives:
+### Solutions:
+## 10
+### Problems:
+### Alternatives:
+### Solutions:
+## 11
+### Problems:
+### Alternatives:
+### Solutions:
+## 12
+### Problems:
+### Alternatives:
+### Solutions:
 
 # 4. Context Canvas:
 
