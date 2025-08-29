@@ -80,3 +80,5 @@
 # 6. VD Map:
 
 
+<img width="1906" height="1569" alt="VD Map drawio" src="https://github.com/user-attachments/assets/20ada04b-a48d-452b-b0b1-24bb7c207ab6" />
+
