@@ -6,9 +6,12 @@
 
 # 4. Context Canvas:
 
+<img width="2397" height="1265" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/bf2e255b-d5f0-4fe9-a8d5-890e7030d3a3" />
+
 # 5. 10 Business Questions:
 
 ## Type 1 - App's Telemetry:
+
 
 1. What is the month-over-month organic growth rate of the app compared to growth driven by sharing?  
 
