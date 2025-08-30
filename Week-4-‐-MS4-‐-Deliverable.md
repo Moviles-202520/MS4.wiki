@@ -83,9 +83,11 @@ A good alternative to this problem is for people to access only websites of orga
 A good solution could be to implement a system that links each media posts with its respective entries in the reputable organizations' websites. This could be done with a plugin for social media apps, or as a separate app where people can post only content verified by external organizations, and from there every person will know for real the people who are behind the content they're consuming, for good or bad purposes.
 ## 3.10.
 ### Problems:
-### Alternatives:
+Although users have access to a constant stream of information from various platforms, they can often feel lost on what is currently going on in their countries and surroundings. They often leave these virtual places feeling uninformed about global events, and unprepared about local ones, which are important when making important decisions in their lives. This is the result of low quality posts that don't really show the reality of what is going on.
+### Alternatives: 
+When faced with this problem, the user decides to rely only on information from personal circles such as family members or close friend groups, who use word of mouth in order to be informed about their surroundings. This is very good for getting reliable information backed by multiple people. However, the good thing about online information is that sometimes you can get easy access and high quality information backed by international groups of experts. This is the kind of content the user wants to focus on.
 ### Solutions:
-
+In order to solve this problem, we can design a platform that can bring the best of both worlds: a real, user-verified community to interact, sharing information relevant to other users; and thoughtful ratings and comments that can help improve the quality of the content we consume, as if it was done by a group of experts, supported by AI tools. This will help the user interact with real people and know if the content they are consuming is worth their attention or not. 
 
 # 4. Context Canvas:
 
