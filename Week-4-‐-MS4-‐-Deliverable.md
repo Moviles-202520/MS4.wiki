@@ -12,13 +12,13 @@
 ### Alternatives: The user has to search and dig through the internet past the click-baits, searching for an article that really has the intention to inform. This process takes time and can be tedious from time to time.
 ### Solutions: Having a visibility system that rewards the news that are better ranked by the users. Better ranked with the metrics our app defines. This metrics include: the amount of misinformation, the amount of favoritism present in the article
 ## 3
-### Problems:
-### Alternatives:
-### Solutions:
+### Problems:Users often fall into echo chambers where they only consume news that confirms their existing beliefs, leading to increased polarization and a narrow understanding of complex issues. Social media algorithms and personalized news feeds reinforce these biases rather than challenging them.
+### Alternatives:Users must consciously seek out opposing viewpoints by manually searching for articles from different political perspectives, which requires significant effort and media literacy skills that many people lack. This process is time-consuming and many users simply avoid it, preferring the comfort of information that aligns with their worldview.
+### Solutions:Implementing a balanced exposure system that presents users with articles covering the same topic from different political perspectives, clearly labeled with bias ratings. The app would encourage users to read multiple viewpoints by showing how their perspective broadens with each additional source, gamifying the process of consuming diverse information.
 ## 4
-### Problems:
-### Alternatives:
-### Solutions:
+### Problems:The current news consumption model rewards emotional manipulation over factual reporting. Articles designed to trigger strong emotional responses (like anger, fear or rage) receive more engagement, clicks, and shares, creating a feedback loop where publishers prioritize sensationalism over accuracy and nuanced reporting.
+### Alternatives:Readers must develop strong critical thinking skills to identify emotionally manipulative content and actively seek out more measured, fact-based reporting. This requires training in media literacy and the discipline to choose less engaging but more informative content, which goes against natural human tendencies to consume emotionally stimulating information.
+### Solutions:Creating a community-driven rating system where users can flag articles as "emotion-driven" versus "informative," with clear metrics and examples. Articles with high emotional manipulation scores would be clearly labeled, and the app would promote content that successfully informs without relying on emotional triggers, rewarding quality journalism through better visibility.
 ## 5
 ### Problems:
 ### Alternatives:
