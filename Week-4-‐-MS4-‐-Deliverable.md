@@ -1,9 +1,11 @@
 # 1. Descriptions:
 ## 1.1 Problem description:
+
 In the modern world, we are surrounded by different media platforms and data formats that provide us with a constant stream of information. Very often, this is done at the expense of quality and reliability of the data, with no sources from trustworthy agencies to back it up, no tools for filtering them, or no thoughtful user-to-user verification. 
 Some posts are deceitful and misinforming, while others are outright junk to engage the users uselessly. This problem has various names: misinformation, fake news, doomscrolling, brainrot, post-truth; and it often traps us in our own lonely echo chambers, without much hope of ever finding truth or quality information.
 The internet has provided us with great cutting-edge tools like news articles, social media posts, message chains, text messages, emails. However, the problem we are pointing out is the content of these data formats. We need to do something to validate the content we are consuming and to ensure its quality.
 ## 2.2. Solution description:
+
 After a procedure of brainstorming, divergence and convergence, as a team we have determined that this problem can be tackled via an open platform that allows users to interact thoughtfully and aid each other in the process of content verification. This is the core of the solution: to build a community of users engaged in pursuing quality information. 
 And it’s very important to note that users will be anonymous: this will avoid them to focus too much on gaining likes for personal reputation, and instead be focused on the quality of the content they post and the comments they give to each other. Posts and comments will still have various ratings and metrics, but they will be anonymous. It works as follows:
 -	Posts, ratings and comments: An user can select some data he has found in any format on other apps (Whatsapp, Instagram, Facebook, SMS, email), and translate it to the format: text + image + url, with the adequate categorization so other users can find it easily. This will then be published on the platform, in a forum site with different categories, and it will be rated by the community on various metrics such as: writing quality, political leaning, sensationalism, AI-generated probability, location of the news, topic of the news. Users can also leave comments (max one per user?).
@@ -22,43 +24,43 @@ And it’s very important to note that users will be anonymous: this will avoid 
 # 2. Extra persona:
 
 # 3. Problems-Alternative-Solutions (PAS):
-## 1
+## 3.1.
 ### Problems: The information given to the reader varies depending on the newspaper he is reading. Leading to misinformation or favoritism. 
 ### Alternatives: The reader searches for various articles one by one, in each article the reader tries to reveal the pieces of misinformation present on the article or the level of favoritism. Which makes the reader read articles the reader wished to not have read, losing time.
 ### Solutions: Having an unified place where the reader can consult all the articles at once that cover certain event. With each article being ranked by favoritism and misinformation. So that the reader does not have to read all the articles.
-## 2
+## 3.2.
 ### Problems: The visibility of the news does not depend on what news paper is the "best" or the more "neutral" less emotionally driven. The news that are more easy to find are, are the ones with more clicks which in most of the times are not the "best".
 ### Alternatives: The user has to search and dig through the internet past the click-baits, searching for an article that really has the intention to inform. This process takes time and can be tedious from time to time.
 ### Solutions: Having a visibility system that rewards the news that are better ranked by the users. Better ranked with the metrics our app defines. This metrics include: the amount of misinformation, the amount of favoritism present in the article
-## 3
+## 3.3.
 ### Problems:Users often fall into echo chambers where they only consume news that confirms their existing beliefs, leading to increased polarization and a narrow understanding of complex issues. Social media algorithms and personalized news feeds reinforce these biases rather than challenging them.
 ### Alternatives:Users must consciously seek out opposing viewpoints by manually searching for articles from different political perspectives, which requires significant effort and media literacy skills that many people lack. This process is time-consuming and many users simply avoid it, preferring the comfort of information that aligns with their worldview.
 ### Solutions:Implementing a balanced exposure system that presents users with articles covering the same topic from different political perspectives, clearly labeled with bias ratings. The app would encourage users to read multiple viewpoints by showing how their perspective broadens with each additional source, gamifying the process of consuming diverse information.
-## 4
+## 3.4.
 ### Problems:The current news consumption model rewards emotional manipulation over factual reporting. Articles designed to trigger strong emotional responses (like anger, fear or rage) receive more engagement, clicks, and shares, creating a feedback loop where publishers prioritize sensationalism over accuracy and nuanced reporting.
 ### Alternatives:Readers must develop strong critical thinking skills to identify emotionally manipulative content and actively seek out more measured, fact-based reporting. This requires training in media literacy and the discipline to choose less engaging but more informative content, which goes against natural human tendencies to consume emotionally stimulating information.
 ### Solutions:Creating a community-driven rating system where users can flag articles as "emotion-driven" versus "informative," with clear metrics and examples. Articles with high emotional manipulation scores would be clearly labeled, and the app would promote content that successfully informs without relying on emotional triggers, rewarding quality journalism through better visibility.
-## 5
+## 3.5.
 ### Problems:
 ### Alternatives:
 ### Solutions:
-## 6
+## 3.6
 ### Problems:
 ### Alternatives:
 ### Solutions:
-## 7
+## 3.7.
 ### Problems:
 ### Alternatives:
 ### Solutions:
-## 8
+## 3.8.
 ### Problems:
 ### Alternatives:
 ### Solutions:
-## 9
+## 3.9.
 ### Problems:
 ### Alternatives:
 ### Solutions:
-## 10
+## 3.10.
 ### Problems:
 ### Alternatives:
 ### Solutions:
@@ -66,7 +68,7 @@ And it’s very important to note that users will be anonymous: this will avoid 
 
 # 4. Context Canvas:
 
-<img width="2397" height="1265" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/bf2e255b-d5f0-4fe9-a8d5-890e7030d3a3" />
+<img height="800" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/bf2e255b-d5f0-4fe9-a8d5-890e7030d3a3" />
 
 # 5. 10 Business Questions:
 
