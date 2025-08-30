@@ -75,9 +75,12 @@ Integrate an AI-driven language analysis tool that detects emotionally charged l
 ### Alternatives:
 ### Solutions:
 ## 3.9.
-### Problems: People can feel overwhelmed by too many news sources and can't tell the true from the false. This is the result from giving open access to internet sharing without placing emphasis on filters that improve the quality and pertinence of content, and thus the hierarchy of online content then relies only on the subjective perception and cheap likes of the multitude of users of the website, who would make a post ascend without much forethought or careful consideration.  
-### Alternatives: A good alternative to this problem is for people to access only websites of organizations with verified track records, such as El Tiempo, el Espectador, RCN, Caracol, in the country of Colombia. This ensures that the content people consume is filtered beforehand by a professional circle of editors and supervisors whose job is to guarantee quality content for users. 
-### Solutions: A good solution could be to implement a system that links each media posts with its respective entries in the reputable organizations' websites. This could be done with a plugin for social media apps, or as a separate app where people can post only content verified by external organizations, and from there every person will know for real the people who are behind the content they're consuming, for good or bad purposes.
+### Problems: 
+People can feel overwhelmed by too many news sources and can't tell the true from the false. This is the result from giving open access to internet sharing without placing emphasis on filters that improve the quality and pertinence of content, and thus the hierarchy of online content then relies only on the subjective perception and cheap likes of the multitude of users of the website, who would make a post ascend without much forethought or careful consideration.  
+### Alternatives: 
+A good alternative to this problem is for people to access only websites of organizations with verified track records, such as El Tiempo, el Espectador, RCN, Caracol, in the country of Colombia. This ensures that the content people consume is filtered beforehand by a professional circle of editors and supervisors whose job is to guarantee quality content for users. 
+### Solutions: 
+A good solution could be to implement a system that links each media posts with its respective entries in the reputable organizations' websites. This could be done with a plugin for social media apps, or as a separate app where people can post only content verified by external organizations, and from there every person will know for real the people who are behind the content they're consuming, for good or bad purposes.
 ## 3.10.
 ### Problems:
 ### Alternatives:
