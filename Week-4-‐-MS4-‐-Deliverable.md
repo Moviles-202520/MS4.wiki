@@ -68,12 +68,18 @@ Readers must critically analyze the language, tone, and sourcing of each article
 Integrate an AI-driven language analysis tool that detects emotionally charged language, polarization, and potential bias in articles. Display clear indicators (e.g., “High Emotional Language,” “Strong Political Bias”) to help users quickly assess the tone and objectivity of the content.
 ## 3.7.
 ### Problems:
+Readers are often exposed to sensationalist headlines designed to attract clicks, making it hard to know whether the news is trustworthy or exaggerated. This causes misinformation and reduces trust in journalism.
 ### Alternatives:
-### Solutions:
+Manually searching multiple sources to compare coverage of the same story and relying on fact-checking websites, which usually cover only a small fraction of circulating news.
+### Solutions: 
+Provide an AI-powered mobile app that automatically evaluates whether a headline or article is sensationalist, giving a simple credibility/sensationalism score.
 ## 3.8.
 ### Problems:
+Researchers and editors struggle to identify large-scale patterns of sensationalism in media outlets. Manually analyzing headlines and content is time-consuming and lacks methodological consistency.
 ### Alternatives:
+Hiring research assistants to code and classify news articles manually, using generic sentiment analysis tools, which are not tailored to detect journalistic sensationalism
 ### Solutions:
+Develop an analytics dashboard that aggregates results from the sensationalism detection AI, allowing filtering by outlet, time period, or topic. Include exportable reports for academic, editorial, or policy use
 ## 3.9.
 ### Problems: 
 People can feel overwhelmed by too many news sources and can't tell the true from the false. This is the result from giving open access to internet sharing without placing emphasis on filters that improve the quality and pertinence of content, and thus the hierarchy of online content then relies only on the subjective perception and cheap likes of the multitude of users of the website, who would make a post ascend without much forethought or careful consideration.  
