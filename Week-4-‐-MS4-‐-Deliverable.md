@@ -25,7 +25,8 @@ And it’s very important to note that users will be anonymous: this will avoid 
 
 # 3. Problems-Alternative-Solutions (PAS):
 ## 3.1.
-### Problems: The information given to the reader varies depending on the newspaper he is reading. Leading to misinformation or favoritism. 
+### Problems: 
+The information given to the reader varies depending on the newspaper he is reading. Leading to misinformation or favoritism. 
 ### Alternatives: 
 The reader searches for various articles one by one, in each article the reader tries to reveal the pieces of misinformation present on the article or the level of favoritism. Which makes the reader read articles the reader wished to not have read, losing time.
 ### Solutions: 
@@ -35,8 +36,8 @@ Having an unified place where the reader can consult all the articles at once th
 The visibility of the news does not depend on what news paper is the "best" or the more "neutral" less emotionally driven. The news that are more easy to find are, are the ones with more clicks which in most of the times are not the "best".
 ### Alternatives:
 The user has to search and dig through the internet past the click-baits, searching for an article that really has the intention to inform. This process takes time and can be tedious from time to time.
-### Solutions
-: Having a visibility system that rewards the news that are better ranked by the users. Better ranked with the metrics our app defines. This metrics include: the amount of misinformation, the amount of favoritism present in the article
+### Solutions: 
+Having a visibility system that rewards the news that are better ranked by the users. Better ranked with the metrics our app defines. This metrics include: the amount of misinformation, the amount of favoritism present in the article
 ## 3.3.
 ### Problems:
 Users often fall into echo chambers where they only consume news that confirms their existing beliefs, leading to increased polarization and a narrow understanding of complex issues. Social media algorithms and personalized news feeds reinforce these biases rather than challenging them.
