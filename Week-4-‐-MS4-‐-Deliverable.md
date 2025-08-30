@@ -26,20 +26,31 @@ And it’s very important to note that users will be anonymous: this will avoid 
 # 3. Problems-Alternative-Solutions (PAS):
 ## 3.1.
 ### Problems: The information given to the reader varies depending on the newspaper he is reading. Leading to misinformation or favoritism. 
-### Alternatives: The reader searches for various articles one by one, in each article the reader tries to reveal the pieces of misinformation present on the article or the level of favoritism. Which makes the reader read articles the reader wished to not have read, losing time.
-### Solutions: Having an unified place where the reader can consult all the articles at once that cover certain event. With each article being ranked by favoritism and misinformation. So that the reader does not have to read all the articles.
+### Alternatives: 
+The reader searches for various articles one by one, in each article the reader tries to reveal the pieces of misinformation present on the article or the level of favoritism. Which makes the reader read articles the reader wished to not have read, losing time.
+### Solutions: 
+Having an unified place where the reader can consult all the articles at once that cover certain event. With each article being ranked by favoritism and misinformation. So that the reader does not have to read all the articles.
 ## 3.2.
-### Problems: The visibility of the news does not depend on what news paper is the "best" or the more "neutral" less emotionally driven. The news that are more easy to find are, are the ones with more clicks which in most of the times are not the "best".
-### Alternatives: The user has to search and dig through the internet past the click-baits, searching for an article that really has the intention to inform. This process takes time and can be tedious from time to time.
-### Solutions: Having a visibility system that rewards the news that are better ranked by the users. Better ranked with the metrics our app defines. This metrics include: the amount of misinformation, the amount of favoritism present in the article
+### Problems: 
+The visibility of the news does not depend on what news paper is the "best" or the more "neutral" less emotionally driven. The news that are more easy to find are, are the ones with more clicks which in most of the times are not the "best".
+### Alternatives:
+The user has to search and dig through the internet past the click-baits, searching for an article that really has the intention to inform. This process takes time and can be tedious from time to time.
+### Solutions
+: Having a visibility system that rewards the news that are better ranked by the users. Better ranked with the metrics our app defines. This metrics include: the amount of misinformation, the amount of favoritism present in the article
 ## 3.3.
-### Problems:Users often fall into echo chambers where they only consume news that confirms their existing beliefs, leading to increased polarization and a narrow understanding of complex issues. Social media algorithms and personalized news feeds reinforce these biases rather than challenging them.
-### Alternatives:Users must consciously seek out opposing viewpoints by manually searching for articles from different political perspectives, which requires significant effort and media literacy skills that many people lack. This process is time-consuming and many users simply avoid it, preferring the comfort of information that aligns with their worldview.
-### Solutions:Implementing a balanced exposure system that presents users with articles covering the same topic from different political perspectives, clearly labeled with bias ratings. The app would encourage users to read multiple viewpoints by showing how their perspective broadens with each additional source, gamifying the process of consuming diverse information.
+### Problems:
+Users often fall into echo chambers where they only consume news that confirms their existing beliefs, leading to increased polarization and a narrow understanding of complex issues. Social media algorithms and personalized news feeds reinforce these biases rather than challenging them.
+### Alternatives:
+Users must consciously seek out opposing viewpoints by manually searching for articles from different political perspectives, which requires significant effort and media literacy skills that many people lack. This process is time-consuming and many users simply avoid it, preferring the comfort of information that aligns with their worldview.
+### Solutions:
+Implementing a balanced exposure system that presents users with articles covering the same topic from different political perspectives, clearly labeled with bias ratings. The app would encourage users to read multiple viewpoints by showing how their perspective broadens with each additional source, gamifying the process of consuming diverse information.
 ## 3.4.
-### Problems:The current news consumption model rewards emotional manipulation over factual reporting. Articles designed to trigger strong emotional responses (like anger, fear or rage) receive more engagement, clicks, and shares, creating a feedback loop where publishers prioritize sensationalism over accuracy and nuanced reporting.
-### Alternatives:Readers must develop strong critical thinking skills to identify emotionally manipulative content and actively seek out more measured, fact-based reporting. This requires training in media literacy and the discipline to choose less engaging but more informative content, which goes against natural human tendencies to consume emotionally stimulating information.
-### Solutions:Creating a community-driven rating system where users can flag articles as "emotion-driven" versus "informative," with clear metrics and examples. Articles with high emotional manipulation scores would be clearly labeled, and the app would promote content that successfully informs without relying on emotional triggers, rewarding quality journalism through better visibility.
+### Problems:
+The current news consumption model rewards emotional manipulation over factual reporting. Articles designed to trigger strong emotional responses (like anger, fear or rage) receive more engagement, clicks, and shares, creating a feedback loop where publishers prioritize sensationalism over accuracy and nuanced reporting.
+### Alternatives:
+Readers must develop strong critical thinking skills to identify emotionally manipulative content and actively seek out more measured, fact-based reporting. This requires training in media literacy and the discipline to choose less engaging but more informative content, which goes against natural human tendencies to consume emotionally stimulating information.
+### Solutions:
+Creating a community-driven rating system where users can flag articles as "emotion-driven" versus "informative," with clear metrics and examples. Articles with high emotional manipulation scores would be clearly labeled, and the app would promote content that successfully informs without relying on emotional triggers, rewarding quality journalism through better visibility.
 ## 3.5.
 ### Problems:
 ### Alternatives:
