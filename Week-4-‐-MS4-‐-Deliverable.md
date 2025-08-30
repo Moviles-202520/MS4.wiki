@@ -44,7 +44,7 @@ Users often fall into echo chambers where they only consume news that confirms t
 ### Alternatives:
 Users must consciously seek out opposing viewpoints by manually searching for articles from different political perspectives, which requires significant effort and media literacy skills that many people lack. This process is time-consuming and many users simply avoid it, preferring the comfort of information that aligns with their worldview.
 ### Solutions:
-Implementing a balanced exposure system that presents users with articles covering the same topic from different political perspectives, clearly labeled with bias ratings. The app would encourage users to read multiple viewpoints by showing how their perspective broadens with each additional source, gamifying the process of consuming diverse information.
+Implementing a balanced exposure system that presents users with articles covering the same topic from different political perspectives, clearly labelled with bias ratings. The app would encourage users to read multiple viewpoints by showing how their perspective broadens with each additional source, gamifying the process of consuming diverse information.
 ## 3.4.
 ### Problems:
 The current news consumption model rewards emotional manipulation over factual reporting. Articles designed to trigger strong emotional responses (like anger, fear or rage) receive more engagement, clicks, and shares, creating a feedback loop where publishers prioritize sensationalism over accuracy and nuanced reporting.
@@ -69,9 +69,9 @@ Creating a community-driven rating system where users can flag articles as "emot
 ### Alternatives:
 ### Solutions:
 ## 3.9.
-### Problems:
-### Alternatives:
-### Solutions:
+### Problems: People can feel overwhelmed by too many news sources and can't tell the true from the false. This is the result from giving open access to internet sharing without placing emphasis on filters that improve the quality and pertinence of content, and thus the hierarchy of online content then relies only on the subjective perception and cheap likes of the multitude of users of the website, who would make a post ascend without much forethought or careful consideration.  
+### Alternatives: A good alternative to this problem is for people to access only websites of organizations with verified track records, such as El Tiempo, el Espectador, RCN, Caracol, in the country of Colombia. This ensures that the content people consume is filtered beforehand by a professional circle of editors and supervisors whose job is to guarantee quality content for users. 
+### Solutions: A good solution could be to implement a system that links each media posts with its respective entries in the reputable organizations' websites. This could be done with a plugin for social media apps, or as a separate app where people can post only content verified by external organizations, and from there every person will know for real the people who are behind the content they're consuming, for good or bad purposes.
 ## 3.10.
 ### Problems:
 ### Alternatives:
