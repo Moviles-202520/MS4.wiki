@@ -22,7 +22,7 @@ And it’s very important to note that users will be anonymous: this will avoid 
 
 
 # 2. Extra persona:
-
+<img width="1160" height="991" alt="Screenshot 2025-08-22 210143" src="https://github.com/I-Bonnett-I/Imagenes/blob/main/Persona.drawio.png"/>
 # 3. Problems-Alternative-Solutions (PAS):
 ## 3.1.
 ### Problems: 
