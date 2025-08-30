@@ -54,12 +54,18 @@ Readers must develop strong critical thinking skills to identify emotionally man
 Creating a community-driven rating system where users can flag articles as "emotion-driven" versus "informative," with clear metrics and examples. Articles with high emotional manipulation scores would be clearly labeled, and the app would promote content that successfully informs without relying on emotional triggers, rewarding quality journalism through better visibility.
 ## 3.5.
 ### Problems:
+Many users lack the time, energy, or media literacy to thoroughly verify the credibility of every news article or social media post they encounter. This leads to the unintentional sharing of misinformation, further propagating false narratives.
 ### Alternatives:
+Users can manually fact-check each article using external fact-checking websites or cross-referencing multiple sources. However, this process is time-consuming, requires knowledge of reliable sources, and is often skipped due to the rapid pace of information consumption on social media.
 ### Solutions:
+Develop an in-app, one-click fact-checking feature that provides users with a credibility score and key points of contention based on crowd-sourced ratings and verified external sources. This allows for quick assessment without disrupting the user's browsing flow.
 ## 3.6
 ### Problems:
+News articles and social media posts often use emotionally charged or polarized language to influence readers, making it difficult to discern factual information from opinion or manipulation.
 ### Alternatives:
+Readers must critically analyze the language, tone, and sourcing of each article themselves—a skill that requires training and conscious effort. Many users may not possess these analytical skills or may not invest the time required.
 ### Solutions:
+Integrate an AI-driven language analysis tool that detects emotionally charged language, polarization, and potential bias in articles. Display clear indicators (e.g., “High Emotional Language,” “Strong Political Bias”) to help users quickly assess the tone and objectivity of the content.
 ## 3.7.
 ### Problems:
 ### Alternatives:
@@ -69,16 +75,13 @@ Creating a community-driven rating system where users can flag articles as "emot
 ### Alternatives:
 ### Solutions:
 ## 3.9.
-### Problems: 
-People can feel overwhelmed by too many news sources and can't tell the true from the false. This is the result from giving open access to internet sharing without placing emphasis on filters that improve the quality and pertinence of content, and thus the hierarchy of online content then relies only on the subjective perception and cheap likes of the multitude of users of the website, who would make a post ascend without much forethought or careful consideration.  
-### Alternatives: 
-A good alternative to this problem is for people to access only websites of organizations with verified track records, such as El Tiempo, el Espectador, RCN, Caracol, in the country of Colombia. This ensures that the content people consume is filtered beforehand by a professional circle of editors and supervisors whose job is to guarantee quality content for users. 
-### Solutions: 
-A good solution could be to implement a system that links each media posts with its respective entries in the reputable organizations' websites. This could be done with a plugin for social media apps, or as a separate app where people can post only content verified by external organizations, and from there every person will know for real the people who are behind the content they're consuming, for good or bad purposes.
+### Problems: People can feel overwhelmed by too many news sources and can't tell the true from the false. This is the result from giving open access to internet sharing without placing emphasis on filters that improve the quality and pertinence of content, and thus the hierarchy of online content then relies only on the subjective perception and cheap likes of the multitude of users of the website, who would make a post ascend without much forethought or careful consideration.  
+### Alternatives: A good alternative to this problem is for people to access only websites of organizations with verified track records, such as El Tiempo, el Espectador, RCN, Caracol, in the country of Colombia. This ensures that the content people consume is filtered beforehand by a professional circle of editors and supervisors whose job is to guarantee quality content for users. 
+### Solutions: A good solution could be to implement a system that links each media posts with its respective entries in the reputable organizations' websites. This could be done with a plugin for social media apps, or as a separate app where people can post only content verified by external organizations, and from there every person will know for real the people who are behind the content they're consuming, for good or bad purposes.
 ## 3.10.
-### Problems: People often get tired about the constant stream of news that seem to "inform" on the surface, but don't actually allow the person to get a real sense of what's really going on in his country and surroundings. More so, these news can actually be fake content generated by AI. This makes the person feel frustrated and uninformed when making important decisions, missing out on important events and updates.
-### Alternatives: A person might choose to go to their preferred media outlet in television or radio, in order to get information that is of high quality, relevant and backed by professional editors and trustworthy sources.
-### Solutions: In order to mix the better functionalities of modern social media with the high quality of traditional outlets, we can implement a bridge between these two services in order to provide the user with an innovative solution that is both a community of internet users who can speak their minds freely, without losing track of what they post, ensuring quality and proper feedback. 
+### Problems:
+### Alternatives:
+### Solutions:
 
 
 # 4. Context Canvas:
