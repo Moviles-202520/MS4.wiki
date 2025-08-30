@@ -80,7 +80,7 @@ Creating a community-driven rating system where users can flag articles as "emot
 
 # 4. Context Canvas:
 
-<img height="800" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/bf2e255b-d5f0-4fe9-a8d5-890e7030d3a3" />
+<img height="700" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/bf2e255b-d5f0-4fe9-a8d5-890e7030d3a3" />
 
 # 5. Business Questions:
 
